@@ -1,8 +1,8 @@
 {
-  "count": 141,
+  "count": 142,
   "total": 161,
-  "dead": 20,
-  "updated": "2026-11-28T17:18:36.570Z",
+  "dead": 19,
+  "updated": "2026-11-28T23:15:28.230Z",
   "sites": [
     {
       "url": "nilseller.com",
@@ -331,6 +331,11 @@
     },
     {
       "url": "jasonyuan.design",
+      "date": "2026-08-24",
+      "status": "ok"
+    },
+    {
+      "url": "atillataskiran.com",
       "date": "2026-08-24",
       "status": "ok"
     },
