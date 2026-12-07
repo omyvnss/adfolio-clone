@@ -1,8 +1,8 @@
 {
-  "count": 142,
+  "count": 141,
   "total": 161,
-  "dead": 19,
-  "updated": "2026-12-06T18:27:51.012Z",
+  "dead": 20,
+  "updated": "2026-12-07T00:52:49.177Z",
   "sites": [
     {
       "url": "nilseller.com",
@@ -121,11 +121,6 @@
     },
     {
       "url": "dom.fyi",
-      "date": "2026-08-21",
-      "status": "ok"
-    },
-    {
-      "url": "gustavofior.com",
       "date": "2026-08-21",
       "status": "ok"
     },
