@@ -1,8 +1,8 @@
 {
-  "count": 140,
+  "count": 141,
   "total": 161,
-  "dead": 21,
-  "updated": "2026-12-13T03:46:46.871Z",
+  "dead": 20,
+  "updated": "2026-12-13T18:45:41.221Z",
   "sites": [
     {
       "url": "nilseller.com",
@@ -221,6 +221,11 @@
     },
     {
       "url": "minnix.cv",
+      "date": "2026-08-21",
+      "status": "ok"
+    },
+    {
+      "url": "anirnair.com",
       "date": "2026-08-21",
       "status": "ok"
     },
