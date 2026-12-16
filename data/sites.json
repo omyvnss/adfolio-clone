@@ -1,8 +1,8 @@
 {
-  "count": 141,
+  "count": 140,
   "total": 161,
-  "dead": 20,
-  "updated": "2026-12-15T06:00:22.986Z",
+  "dead": 21,
+  "updated": "2026-12-16T02:11:05.847Z",
   "sites": [
     {
       "url": "nilseller.com",
@@ -241,11 +241,6 @@
     },
     {
       "url": "mononym.com",
-      "date": "2026-08-21",
-      "status": "ok"
-    },
-    {
-      "url": "15min.design",
       "date": "2026-08-21",
       "status": "ok"
     },
