@@ -1,8 +1,8 @@
 {
-  "count": 141,
+  "count": 142,
   "total": 161,
-  "dead": 20,
-  "updated": "2026-12-18T00:07:39.896Z",
+  "dead": 19,
+  "updated": "2026-12-18T06:07:59.930Z",
   "sites": [
     {
       "url": "nilseller.com",
@@ -206,6 +206,11 @@
     },
     {
       "url": "ragojose.com",
+      "date": "2026-08-21",
+      "status": "ok"
+    },
+    {
+      "url": "victorlbq.fr",
       "date": "2026-08-21",
       "status": "ok"
     },
