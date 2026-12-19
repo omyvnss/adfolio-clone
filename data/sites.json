@@ -1,8 +1,8 @@
 {
-  "count": 141,
+  "count": 142,
   "total": 161,
-  "dead": 20,
-  "updated": "2026-12-18T22:35:48.060Z",
+  "dead": 19,
+  "updated": "2026-12-19T01:50:57.309Z",
   "sites": [
     {
       "url": "nilseller.com",
@@ -111,6 +111,11 @@
     },
     {
       "url": "mocarski.design",
+      "date": "2026-08-21",
+      "status": "ok"
+    },
+    {
+      "url": "jespervos.com",
       "date": "2026-08-21",
       "status": "ok"
     },
