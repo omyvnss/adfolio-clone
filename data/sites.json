@@ -1,8 +1,8 @@
 {
-  "count": 141,
+  "count": 143,
   "total": 161,
-  "dead": 20,
-  "updated": "2026-12-21T06:46:17.649Z",
+  "dead": 18,
+  "updated": "2026-12-21T16:31:56.786Z",
   "sites": [
     {
       "url": "nilseller.com",
@@ -251,6 +251,11 @@
     },
     {
       "url": "faizanwar.com",
+      "date": "2026-08-21",
+      "status": "ok"
+    },
+    {
+      "url": "tino.works",
       "date": "2026-08-21",
       "status": "ok"
     },
@@ -556,6 +561,11 @@
     },
     {
       "url": "maxpotze.com",
+      "date": "2026-08-24",
+      "status": "ok"
+    },
+    {
+      "url": "thisispam.com",
       "date": "2026-08-24",
       "status": "ok"
     },
