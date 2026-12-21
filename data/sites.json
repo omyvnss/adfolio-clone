@@ -2,7 +2,7 @@
   "count": 141,
   "total": 161,
   "dead": 20,
-  "updated": "2026-12-21T00:06:36.789Z",
+  "updated": "2026-12-21T06:46:17.649Z",
   "sites": [
     {
       "url": "nilseller.com",
@@ -560,11 +560,6 @@
       "status": "ok"
     },
     {
-      "url": "thisispam.com",
-      "date": "2026-08-24",
-      "status": "ok"
-    },
-    {
       "url": "omercan.io",
       "date": "2026-08-24",
       "status": "ok"
@@ -641,6 +636,11 @@
     },
     {
       "url": "felipe.design",
+      "date": "2026-08-24",
+      "status": "ok"
+    },
+    {
+      "url": "eryc.cc",
       "date": "2026-08-24",
       "status": "ok"
     },
