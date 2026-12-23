@@ -1,8 +1,8 @@
 {
-  "count": 142,
+  "count": 143,
   "total": 161,
-  "dead": 19,
-  "updated": "2026-12-23T06:55:58.358Z",
+  "dead": 18,
+  "updated": "2026-12-23T14:37:53.704Z",
   "sites": [
     {
       "url": "nilseller.com",
@@ -556,6 +556,11 @@
     },
     {
       "url": "jimmyl.ee",
+      "date": "2026-08-24",
+      "status": "ok"
+    },
+    {
+      "url": "maxpotze.com",
       "date": "2026-08-24",
       "status": "ok"
     },
