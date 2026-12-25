@@ -1,8 +1,8 @@
 {
-  "count": 143,
+  "count": 142,
   "total": 161,
-  "dead": 18,
-  "updated": "2026-12-24T21:47:14.737Z",
+  "dead": 19,
+  "updated": "2026-12-25T02:05:10.875Z",
   "sites": [
     {
       "url": "nilseller.com",
@@ -71,11 +71,6 @@
     },
     {
       "url": "tldr.aryank.space",
-      "date": "2026-08-21",
-      "status": "ok"
-    },
-    {
-      "url": "dqnamo.com",
       "date": "2026-08-21",
       "status": "ok"
     },
